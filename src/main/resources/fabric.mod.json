@@ -3,15 +3,15 @@
 	"id": "aetheris",
 	"version": "${version}",
 	"name": "Aetheris",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Utility mod for Minecraft.",
 	"authors": [
-		"Me!"
+		"SuckS1de"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/AetherisUtils",
+		"sources": "https://github.com/SuckS1de/Aetheris"
 	},
-	"license": "CC0-1.0",
+	"license": "GPL-3.0-only",
 	"icon": "assets/aetheris/icon.png",
 	"environment": "*",
 	"entrypoints": {
