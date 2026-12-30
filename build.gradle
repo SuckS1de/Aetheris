@@ -22,6 +22,12 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.48")
     testCompileOnly("org.projectlombok:lombok:1.18.48")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.48")
+    //network
+    implementation "io.netty:netty-handler-proxy:4.1.82.Final"
+    implementation "io.netty:netty-codec-socks:4.1.82.Final"
+    include "io.netty:netty-handler-proxy:4.1.82.Final"
+    include "io.netty:netty-codec-socks:4.1.82.Final"
+
 }
 
 processResources {

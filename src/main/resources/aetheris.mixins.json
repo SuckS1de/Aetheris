@@ -12,7 +12,9 @@
     "requireAnnotations": true
   },
   "client": [
+    "ChatScreenMixin",
     "KeyboardMixin",
-    "MinecraftMixin"
+    "MinecraftMixin",
+    "MouseHandlerMixin"
   ]
 }

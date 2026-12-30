@@ -1,6 +1,7 @@
 package wtf.aetheris.modules.api;
 
 import com.google.common.eventbus.Subscribe;
+import lombok.Getter;
 import wtf.aetheris.Aetheris;
 import wtf.aetheris.api.events.EventKey;
 
@@ -8,6 +9,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ModuleManager {
+    @Getter
     List<Module> modules = new ArrayList<>();
 
     public ModuleManager() {
